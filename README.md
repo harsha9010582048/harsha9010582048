@@ -1,24 +1,91 @@
-# 💫 About Me:
-I'm Paluru Hussain Setty, a Computer Science Engineering (AI & ML) student passionate about building software that solves real-world problems.<br><br>💻 I work with Python, Java, JavaScript, React.js, Node.js, Express.js, MongoDB, and Machine Learning.<br><br>🚀 I enjoy developing projects in:<br><br>Full-Stack Web Development<br>Artificial Intelligence & Machine Learning<br>Computer Vision<br>Cybersecurity<br>Data Analytics<br><br>📚 Currently exploring modern software engineering practices, cloud technologies, and AI-powered applications.<br><br>🏆 Some projects I've built:<br><br>Smart Cyber Reconnaissance Tool Using AI<br>Sign Language to Text Conversion System<br>Ad Blocker Using Random Forest<br>Crop Yield Prediction using Machine Learning<br><br>🌱 I believe in continuous learning, clean code, and building technology that creates meaningful impact.<br><br>📫 Feel free to connect, collaborate, or discuss technology and innovation.<br><br>"Code. Learn. Build. Repeat." 🚀
+<h1 align="center">Hi there, I'm Paluru Hussain Setty 👋</h1>
+<h3 align="center">Software Engineer | AI/ML Enthusiast | B.Tech CSE (AI & ML)</h3>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Building+AI+Agents+%26+ML+Systems;Exploring+Quantum+Computing;Open+to+Software+Engineering+Roles" alt="Typing SVG" />
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/paluruhussainsetty/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:paluruharsha2005@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=harsha9010582048&theme=gruvbox_light&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=harsha9010582048&theme=gruvbox_light&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=harsha9010582048&theme=gruvbox_light&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=harsha9010582048&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <a href="https://linkedin.com/in/paluruhussainsetty"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:paluruharsha2005@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/harsha9010582048"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=harsha9010582048&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🚀 About Me
+
+- 🎓 Recent **B.Tech in Computer Science (AI & ML)** graduate — Malla Reddy College of Engineering and Technology, Hyderabad (CGPA: 8.15)
+- 💼 Actively looking for **Software Engineering** and **Data/AI** roles at product and MNC companies
+- 🧠 Interested in **AI/ML systems**, **quantum computing**, and building practical, end-to-end software projects
+- 🤖 Recently exploring **AI agents** — from no-code tools (n8n, Zapier) to custom Python agents using the Anthropic API
+- 📍 Based in Hyderabad, India
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PennyLane-Quantum%20ML-9C27B0?style=flat-square"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+</p>
+
+---
+
+### 🌟 Featured Projects
+
+| Project | Description |
+|---|---|
+| 🦴 **[Hybrid Quantum-CNN for Osteoporosis Detection](#)** | A hybrid deep learning system combining CNNs with attention mechanisms and variational quantum circuits (PennyLane) to classify osteoporosis from knee X-ray images, deployed via Flask. |
+| 🍔 **[Food Delivery App](#)** | Full-stack food ordering platform built with the MERN stack (MongoDB, Express, React, Node.js). |
+| 🤟 **Sign Language to Text Converter** | Computer vision system that translates sign language gestures into readable text in real time. |
+| 🌾 **Crop Yield Prediction & Disease Detection** | ML models to predict crop yield and detect plant diseases from image and environmental data. |
+| 🚫 **Ad Blocker using Random Forest Classifier** | A machine learning–based ad blocker that classifies and filters ad content using a Random Forest model. |
+| 💬 **Chart Bot Using AI** | An AI-powered chatbot for interactive data/chart-based conversations. |
+
+> 📌 Check out my [pinned repositories](https://github.com/harsha9010582048?tab=repositories) for code and details.
+
+---
+
+### 🎓 Certifications
+
+- ☁️ AWS Academy Graduate
+- 🌐 Cambridge English C1
+- 💻 Flipkart Software Development Track
+- 🛡️ NASSCOM Great AppSec Hackathon 2024 — Certificate of Merit
+- 🏆 Prod-E-G Hackathon 2024
+- 💳 TVS Credit E.P.I.C 6.0
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=harsha9010582048&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harsha9010582048&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsha9010582048&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+</p>
+
+---
+
+### 📫 Let's Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/paluruhussainsetty">LinkedIn</a> •
+  <a href="mailto:paluruharsha2005@gmail.com">Email</a> •
+  <a href="https://github.com/harsha9010582048">GitHub</a>
+</p>
+
+<p align="center"><i>Open to Software Engineering, Data Analyst, and AI/ML roles — let's build something great together!</i></p>
